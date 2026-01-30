@@ -1,0 +1,217 @@
+.partnershipsSection {
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+  color: #ffffff;
+  padding: 80px 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.heading {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 4rem;
+  background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.highlight {
+  color: #3B82F6;
+  -webkit-text-fill-color: #3B82F6;
+}
+
+.contentWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.imageSection {
+  position: relative;
+}
+
+.imagePlaceholder {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  aspect-ratio: 3/2;
+}
+
+.partnershipImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+
+.textSection {
+  display: flex;
+  justify-content: center;
+}
+
+.contentCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2.5rem;
+  max-width: 500px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.contentCard:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(59, 130, 246, 0.3);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+.logoContainer {
+  margin-bottom: 1.5rem;
+}
+
+.indihoodLogo {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 8px 16px;
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.logoText {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.statsBadge {
+  background: rgba(59, 130, 246, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 8px;
+  padding: 12px 20px;
+  color: #3B82F6;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+}
+
+.cardDescription {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #a0a0a0;
+  margin-bottom: 2rem;
+}
+
+.readMoreBtn {
+  background: transparent;
+  color: #3B82F6;
+  border: 1px solid #3B82F6;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.readMoreBtn:hover {
+  background: #3B82F6;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.readMoreBtn svg {
+  transition: transform 0.3s ease;
+}
+
+.readMoreBtn:hover svg {
+  transform: translateX(4px);
+}
+
+@media (max-width: 968px) {
+  .contentWrapper {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .textSection {
+    order: 2;
+  }
+  
+  .imageSection {
+    order: 1;
+  }
+  
+  .contentCard {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .partnershipsSection {
+    padding: 60px 20px;
+  }
+  
+  .heading {
+    margin-bottom: 3rem;
+  }
+  
+  .contentWrapper {
+    gap: 2rem;
+  }
+  
+  .contentCard {
+    padding: 2rem;
+  }
+  
+  .cardTitle {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .partnershipsSection {
+    padding: 40px 20px;
+  }
+  
+  .heading {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .contentCard {
+    padding: 1.5rem;
+  }
+  
+  .cardTitle {
+    font-size: 1.2rem;
+  }
+  
+  .cardDescription {
+    font-size: 0.95rem;
+  }
+  
+  .readMoreBtn {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+}

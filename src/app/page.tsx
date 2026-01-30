@@ -47,10 +47,10 @@ export default function Home() {
                 <PartnershipSection /> 
                 <CaseStudiesSection />
                 <Banner
-                  title="Stop firefighting. Start shipping "
-                  highlight="with confidence."
-                  description="You've got a product to build and users to delight. Let us handle the testing so you can focus on what matters most  shipping great software that works."
-                  subDescription="You've got a product to build and users to delight. Let us handle the testing so you can focus on what matters most  shipping great software that works."
+                  title="You can bet on us to deliver quality"
+                  highlight="deliver quality"
+                  description="Your fintech product shouldn’t look like a bad bet. Our BFSI testing services will make sure it doesn’t. We’ll test, push, and prod every bit to ensure it works perfectly, to inspire customer trust and loyalty."
+                
                   ctaLabel="Talk to an expert"
                   ctaHref="/how-we-work"
                 />
